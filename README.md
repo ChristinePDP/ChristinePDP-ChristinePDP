@@ -1,6 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1a0a2e,100:0d1117&height=200&section=header&text=Hi%20there%2C%20I%27m%20Christine%20P.%20De%20Padua%20%F0%9F%91%8B&fontSize=28&fontColor=ff6eb4&animation=twinkling&fontAlignY=40&desc=Fullstack%20Developer%20in%20Progress%20%C2%B7%20BS%20Information%20Technology%20Student%20%C2%B7%20Philippines%20%F0%9F%87%B5%F0%9F%87%AD&descAlignY=62&descSize=13&descColor=c084fc&stroke=ff6eb4&strokeWidth=1)
+# Hi there, I'm Christine P. De Padua 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=FF6EB4&center=true&vCenter=true&width=500&lines=puyat+na+naman+po)](https://git.io/typing-svg)
 
 <br/>
 
